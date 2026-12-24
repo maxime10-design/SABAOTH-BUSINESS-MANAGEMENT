@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SABAOTH Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
+<main id="auth"><form id="login"><h1>SABAOTH</h1><p>Sign in to your shop counter.</p>
+<input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" minlength="8" required>
+<button>Sign in</button><button type="button" id="signup" class="ghost">Create account</button><button type="button" id="forgot" class="ghost">Forgot password?</button><p id="msg" role="status"></p></form></main>
+<div id="app" hidden><aside><div class="brand"><strong>SABAOTH</strong><span>BUSINESS MANAGEMENT</span></div><nav></nav><button id="out" class="ghost">Sign out</button></aside><section><header><h2></h2><span id="who"></span></header><div id="view"></div></section></div>
+<dialog><form id="dlg"></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1"></script><script src="app.js"></script></body></html>
